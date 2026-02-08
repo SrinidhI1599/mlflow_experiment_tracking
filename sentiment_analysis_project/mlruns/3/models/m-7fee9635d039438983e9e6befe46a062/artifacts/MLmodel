@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/ragha/python_files/innomatics/sentiment_analysis_project/mlruns/3/models/m-7fee9635d039438983e9e6befe46a062/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-7fee9635d039438983e9e6befe46a062
+model_size_bytes: 910
+model_uuid: m-7fee9635d039438983e9e6befe46a062
+prompts: null
+run_id: 47f42df7f4804c85b724f6fe6d399b62
+utc_time_created: '2026-02-07 07:15:41.803447'
